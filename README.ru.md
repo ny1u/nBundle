@@ -41,7 +41,7 @@
 
 Семь моделей усилителей для чистого звука, насыщения и перегруза. Выберите Clean, Boost, Blues, Rock, Lead, Heavy или Bass. Настройте Gain и Volume, затем подберите баланс трёх полос эквалайзера и Presence. В режиме Dual каналы обрабатываются раздельно. Dry/Wet позволяет подмешать чистый сигнал.
 
-[GitHub](https://github.com/ny1u/nAmp) · [Release 1.0](https://github.com/ny1u/nAmp/releases/tag/v1.0.0)
+[GitHub](https://github.com/ny1u/nAmp) · [Release 1.0](https://github.com/ny1u/nAmp/releases/tag/v1.0)
 
 <img src="images/nAmp.png" width="480" alt="nAmp">
 

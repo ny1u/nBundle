@@ -41,7 +41,7 @@ Add grain to a sound, from a soft rustle to a digital rasp. A modulated short de
 
 Shape clean tones, saturation and distortion with seven amp models. Choose Clean, Boost, Blues, Rock, Lead, Heavy or Bass. Balance Gain and Volume, then adjust the three-band EQ and Presence. Dual processes the channels separately. Use Dry/Wet to bring the original attack back.
 
-[GitHub](https://github.com/ny1u/nAmp) · [Release 1.0](https://github.com/ny1u/nAmp/releases/tag/v1.0.0)
+[GitHub](https://github.com/ny1u/nAmp) · [Release 1.0](https://github.com/ny1u/nAmp/releases/tag/v1.0)
 
 <img src="images/nAmp.png" width="480" alt="nAmp">
 
