@@ -1,5 +1,12 @@
 # nBundle 1.0 · by ny1u
 
+<p align="center">
+  <a href="https://github.com/ny1u/nBridge"><img src="images/link-nBridge.svg" alt="nBridge" width="158" height="44"></a>
+  <a href="https://github.com/ny1u/nCorpus"><img src="images/link-nCorpus.svg" alt="nCorpus" width="158" height="44"></a>
+  <a href="https://github.com/ny1u/nErosion"><img src="images/link-nErosion.svg" alt="nErosion" width="158" height="44"></a>
+  <a href="https://github.com/ny1u/nAmp"><img src="images/link-nAmp.svg" alt="nAmp" width="158" height="44"></a>
+</p>
+
 ![nBundle 1.0](images/nBundle-1.0.png)
 
 Four free, open-source VST3 plug-ins by ny1u. Capture audio, play resonators, add noise and drive an amp with a consistent set of controls across DAWs.
