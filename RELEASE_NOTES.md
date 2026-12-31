@@ -21,3 +21,8 @@ Windows 10 2004+ or 11 x64 with a 64-bit VST3 host. Apple Silicon with a native 
 Windows installers are unsigned. Mac plug-ins use ad hoc signing. Packages are unsigned and not notarized. Gatekeeper may block installation. Verify the SHA-256 checksum and keep system protections enabled.
 
 Use the PKG for nBridge AU. Back up projects before replacing preview builds. Windows 10 app capture is experimental. See the [project pages](https://github.com/ny1u/nBundle) for licensing, requirements and limitations.
+
+
+## Media Tools source and notices
+
+The nBridge logo is original artwork by ny1u. For Windows Media Tools use Windows 10 22H2 or later. Keep nBundle-1.0-Notices.zip with the Mac PKG. Its updated artwork credit supersedes the older note in the signed plug-in. Companion downloads include nBundle-1.0-Media-Sources.zip, nBridge-1.0-Windows-FFmpeg-Sources.zip and nBridge-1.0-Python-Sources.zip. See the [build notes](https://github.com/ny1u/nBridge/blob/v1.0.0/MEDIA_BUILD.md) for helper versions and verification limits.

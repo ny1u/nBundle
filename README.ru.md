@@ -63,3 +63,6 @@ EXE и PKG не подписаны издателем. Подпись плаги
 [Telegram](https://t.me/ny1u2007) · [GitHub](https://github.com/ny1u) · [YouTube](https://youtube.com/@ny1u) · [SoundCloud](https://soundcloud.com/ny1u)
 
 Авторский код каждого плагина распространяется под AGPL-3.0-only. Лицензии зависимостей приведены в отдельных репозиториях. Три эффекта вдохновлены устройствами Ableton Live. Это независимые разработки без связи с Ableton и Softube. Звучание и поведение могут отличаться.
+
+
+Для Media Tools в nBridge используйте Windows 10 22H2 или новее. Автор логотипа nBridge — ny1u. Актуальные сведения для Mac приложены к PKG в nBundle-1.0-Notices.zip.

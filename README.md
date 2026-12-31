@@ -63,3 +63,6 @@ Start capture with monitoring off to prevent feedback. App capture is experiment
 [Telegram](https://t.me/ny1u2007) · [GitHub](https://github.com/ny1u) · [YouTube](https://youtube.com/@ny1u) · [SoundCloud](https://soundcloud.com/ny1u)
 
 Each plug-in’s original code uses AGPL-3.0-only. See each project for its license and dependency notices. The last three effects draw inspiration from Ableton Live. Independent work without affiliation to Ableton or Softube. Sound and behaviour may differ.
+
+
+For nBridge Media Tools use Windows 10 22H2 or later. Original nBridge logo by ny1u. Updated Mac credits and license texts accompany the PKG in nBundle-1.0-Notices.zip.
